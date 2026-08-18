@@ -1,0 +1,9 @@
+Ex: "Sharhukh Khan Spotted Riding a Buffalo Near a India Gate"
+1] What I build ?
+  : fake and funny headline banvel random worlds la pik karun 
+2] How ?
+  : 3-4 words 
+    Subjects: (who , what)
+    Actions
+3] Concepts : lists,random.choice(),print,input,while loop,string concatination 
+                 
